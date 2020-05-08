@@ -1,5 +1,13 @@
 Welcome to the ticket-booking wiki!
 
-* Query whether there are any available tickets for a given event
-* Book tickets 
-* Lookup ticket information 
+Project details :
+
+A simple easy-to-use website to look up event information, availability, book tickets, cancel bookings and view bookings. 
+
+I'm using several services provided by AWS to build this website. 
+
+1. EC2
+2. SNS
+3. SQS
+4. Lambda
+5. Dynamo DB
